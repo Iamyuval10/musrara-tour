@@ -127,9 +127,7 @@ function openRec(n){
  $("home").hidden=true;$("player").hidden=false;window.scrollTo(0,0);
  $("badge").textContent="הקלטה "+cur.n+" מתוך 4";
  $("pTitle").textContent=cur.title;
- var t=$("tr");
- if(cur.text){t.textContent=cur.text;t.className="tr"}else{t.textContent="התמלול יופיע כאן";t.className="tr empty"}
- t.scrollTop=0;
+$("tr").hidden=true;
  $("end").hidden=true;$("missing").hidden=true;
  $("fill").style.width="0";$("cur").textContent="0:00";$("dur").textContent="0:00";
  $("pp").innerHTML=PLAY;
